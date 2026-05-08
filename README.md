@@ -10,7 +10,7 @@ Statistical analysis of the Medical Cost Personal Dataset (1,338 policyholders, 
 
 ## Contents
 
-- `DataScience_Assignment3_Solution.ipynb` - main analysis notebook
+- `Data Science_A3_21F-9649_21F-9346.ipynb` - main analysis notebook
 
 ### Part 1 - Distribution Fitting
 - 1.1 Normal distribution fit on BMI (Q1-5)
@@ -31,7 +31,7 @@ Statistical analysis of the Medical Cost Personal Dataset (1,338 policyholders, 
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy jupyter
-jupyter notebook DataScience_Assignment3_Solution.ipynb
+jupyter notebook "Data Science_A3_21F-9649_21F-9346.ipynb"
 ```
 
 The dataset is loaded directly from the GitHub URL inside the notebook, so no local data file is required.
